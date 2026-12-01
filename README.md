@@ -9,6 +9,8 @@ From Nous' Hermes, the way they present the tool:
 ## Arkiv for aktive prosjektmedlemmer
 https://github.uio.no/ragnhsu/ki-paa-vm/blob/main/README.md
 
+[Ved krise bruker vi Leap chat](https://leapchat.org/#BlimpJazzExuberantAnimalHunterYiddishPheasantLuxuriousStylusEclipseMuppetFocusMangoCognitiveLeversBriefcaseUpwindReentryEngineAlmanacFossilDibsElbowAnesthesiaChopsticks)
+
 ## 🎯 Ukens Agenda / Fokusområde
 - [X] Alle brukere må sjekke at systemene virker, og legge inn informasjon her, dersom noe knirker.
 
